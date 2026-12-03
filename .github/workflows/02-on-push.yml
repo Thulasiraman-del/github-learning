@@ -1,0 +1,11 @@
+name: 02-on-push
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Github actions done
+        run: |
+          echo "birds scream"
+          echo "latest bridge"
