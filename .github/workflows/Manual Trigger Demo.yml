@@ -1,9 +1,11 @@
 name: Manual Trigger Demo
+
 on:
-  workflow_dispatch
+  workflow_dispatch:       # Enables the "Run workflow" button in GitHub UI
+
 jobs:
   greet:
     runs-on: ubuntu-latest
     steps:
-      - name: Print Message
-        run: echo"Manual Trigger by ${{github.actor}}
+      - name: Print message
+        run: echo "Manually triggered by ${{ github.actor }}"
